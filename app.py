@@ -7,8 +7,8 @@ app = Flask(__name__)
 # ✅ Database connection
 db = mysql.connector.connect(
     host="localhost",
-    user="Your DB username",       
-    password="Your DB password",  
+    user="root",       
+    password="Harshae@0406",  
     database="todo_db"      
 )
 
@@ -75,3 +75,4 @@ def delete_task(id):
 
 if __name__ == "__main__":
     app.run(debug=True)
+;kblblmbb
